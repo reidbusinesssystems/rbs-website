@@ -7,7 +7,7 @@ export default function Navigation() {
   <img
     src="/rbs-logo.png"
     alt="Reid Business Solutions"
-    className="h-40 w-auto"
+    className="h-30 w-auto"
   />
 
 
