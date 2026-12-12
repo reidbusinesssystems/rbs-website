@@ -1,15 +1,15 @@
 export default function Navigation() {
     return (
       <header className="sticky top-0 bg-white border-b border-gray-200">
-        <nav className="max-w-7xl mx-auto flex items-center justify-between px-8 py-5">
+        <nav className="max-w-7xl mx-auto flex items-center justify-between px-8 py-6">
   
-        <div className="flex items-center gap-4">
+        <div className="flex items-center">
+  <img
+    src="/rbs-logo.png"
+    alt="Reid Business Solutions"
+    className="h-40 w-auto"
+  />
 
-<img
-  src="/rbs-logo.png"
-  alt="Reid Business Solutions"
-  className="h-14 w-auto"
-/>
 
 <div>
   <p className="text-sm text-gray-500">
