@@ -11,11 +11,6 @@ export default function Navigation() {
   />
 
 
-<div>
-  <p className="text-sm text-gray-500">
-    Business First. Technology Enabled.
-  </p>
-</div>
 
 </div>
   

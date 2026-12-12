@@ -1,6 +1,6 @@
 export default function Hero() {
     return (
-      <section className="max-w-7xl mx-auto px-8 py-24">
+      <section className="max-w-7xl mx-auto px-8 py-16">
   
         <div className="grid lg:grid-cols-2 gap-16 items-center">
   
